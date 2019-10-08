@@ -20,3 +20,8 @@ Los paradigmas pueden ser considerados como patrones de pensamiento para la reso
 No es mejor uno que otro sino que cada uno tiene ventajas y desventajas. También hay situaciones donde un paradigma resulta más apropiado que otro.
 
 Hay multitud de ellos atendiendo a alguna particularidad metodológica o funcional Cuando un lenguaje refleja bien un paradigma particular, se dice que soporta el paradigma, y en la práctica un lenguaje que soporta correctamente un paradigma, es difícil distinguirlo del propio paradigma, por lo que se identifica con él.
+### Bibliografías:
+* https://www.monografias.com/trabajos107/paradigmas-programacion/paradigmas-programacion.shtml
+* https://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
+* https://ed.team/blog/paradigmas-de-programacion
+
