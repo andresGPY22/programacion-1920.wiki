@@ -53,3 +53,7 @@ ej.  si  “a” es igual a 5 y a-=10, entonces “a” sera igual a -5
 * *=, multiplica  a la variable del lado izquierdo el valor del lado derecho.
 ej.  si  “a” es igual a 5 y a*=10, entonces “a” sera igual a 50
 
+Bibliográfias:
+-http://codigoprogramacion.com/cursos/tutoriales-python/operadores-basicos-de-python.html#.XcQGuJnpIwA
+- 
+https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_aritmeticos.html
