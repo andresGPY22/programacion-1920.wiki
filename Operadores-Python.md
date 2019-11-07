@@ -25,8 +25,8 @@ resultado = a // b #resultado = 3, no 3.3333
 resultado = a % b #resultado es 1
 ### #exponencial, eleva a la potencia de
 resultado = a **3#10 elevado a 3 = 1000
-# Operadores aritméticos
-Los operadores aritméticos son los mas sencillos de todos, se utilizan para realizar operaciones aritméticas básicas, es decir sumas, restas, multiplicación división, modulo/residual, y exponenciales.
+# Operadores de comparación 
+Los operadores de comparación se usan para evaluar expresiones que solo pueden tener 2 resultados, estos resultados son verdadero o falso (true o false) 
 * == , evalúa como verdadero si 2 variables son iguales
 * != ,evalúa como verdadero si 2 variables son diferentes
 * <> , lo mismo que !=
