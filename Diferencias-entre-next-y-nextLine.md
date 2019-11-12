@@ -52,5 +52,6 @@ Scanner in = new Scanner(System.in);
         s[i] = in.nextLine();
     }
 ## Bibliografias:
--https://javacodebasics.blogspot.com/2013/03/diferencia-entre-next-y-nextline-en-java.html 
+-https://javacodebasics.blogspot.com/2013/03/diferencia-entre-next-y-nextline-en-java.html
+ 
 -https://rstopup.com/cual-es-la-diferencia-entre-next-y-nextline-metodos-de-escaner-de-clase.html
